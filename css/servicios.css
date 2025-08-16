@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+section {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  font-size: 1rem;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section__img {
+  width: 10%;
+  position: absolute;
+  top: 100px;
+  left: 50px;
+  animation: pinguino 10s linear infinite;
+}
+
+@keyframes pinguino {
+  0% {
+    transform: translate(0,0);
+  }
+
+  25% {
+    transform: translate(800px,0);
+  }
+
+  30% {
+    transform: translate(800px, 0) rotate(90deg);
+  }
+
+  50% {
+    transform: translate(800px, 400px) rotate(90deg);
+  }
+
+  63% {
+    transform: translate(800px, 400px) rotate(180deg);
+  }
+
+  90% {
+    transform: translate(0, 400px) rotate(270deg);
+  }
+
+  95% {
+    transform: translate(0, 0) rotate(270deg);
+  }
+
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
